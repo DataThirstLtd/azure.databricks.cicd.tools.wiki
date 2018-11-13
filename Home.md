@@ -1,7 +1,7 @@
 # User Documentation for azure.databricks.cicd.tools Module
 
 ## DBFS
-- [Add-DatabricksDBFSFile](Add-DatabricksDBFSFile.md)
+- [Add-DatabricksDBFSFile](Add-DatabricksDBFSFile.md)[Bob](Add-DatabricksDBFSFile)
 - [Get-DatabricksDBFSFolder](Get-DatabricksDBFSFolder.md)
 - [Remove-DatabricksDBFSItem](Remove-DatabricksDBFSItem.md)
 
