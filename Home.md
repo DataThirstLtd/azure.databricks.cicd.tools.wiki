@@ -1,35 +1,35 @@
 # User Documentation for azure.databricks.cicd.tools Module
 
 ## DBFS
-- [Add-DatabricksDBFSFile](Add-DatabricksDBFSFile.md)[Bob](Add-DatabricksDBFSFile)
-- [Get-DatabricksDBFSFolder](Get-DatabricksDBFSFolder.md)
-- [Remove-DatabricksDBFSItem](Remove-DatabricksDBFSItem.md)
+- [Add-DatabricksDBFSFile](Add-DatabricksDBFSFile)
+- [Get-DatabricksDBFSFolder](Get-DatabricksDBFSFolder)
+- [Remove-DatabricksDBFSItem](Remove-DatabricksDBFSItem)
 
 ## Notebooks
-- [Add-DatabricksFolder](Add-DatabricksFolder.md)
-- [Export-DatabricksFolder](Export-DatabricksFolder.md)
-- [Import-DatabricksFolder](Import-DatabricksFolder.md)
+- [Add-DatabricksFolder](Add-DatabricksFolder)
+- [Export-DatabricksFolder](Export-DatabricksFolder)
+- [Import-DatabricksFolder](Import-DatabricksFolder)
 
 ## Clusters
-- [Get-DatabricksClusters](Get-DatabricksClusters.md)
-- [Get-DatabricksNodeTypes](Get-DatabricksNodeTypes.md)
-- [Get-DatabricksSparkVersions](Get-DatabricksSparkVersions.md)
-- [New-DatabricksCluster](New-DatabricksCluster.md)
-- [Remove-DatabricksCluster](Remove-DatabricksCluster.md)
-- [Start-DatabricksCluster](Start-DatabricksCluster.md)
-- [Stop-DatabricksCluster](Stop-DatabricksCluster.md)
-- [Update-DatabricksClusterResize](Update-DatabricksClusterResize.md)
+- [Get-DatabricksClusters](Get-DatabricksClusters)
+- [Get-DatabricksNodeTypes](Get-DatabricksNodeTypes)
+- [Get-DatabricksSparkVersions](Get-DatabricksSparkVersions)
+- [New-DatabricksCluster](New-DatabricksCluster)
+- [Remove-DatabricksCluster](Remove-DatabricksCluster)
+- [Start-DatabricksCluster](Start-DatabricksCluster)
+- [Stop-DatabricksCluster](Stop-DatabricksCluster)
+- [Update-DatabricksClusterResize](Update-DatabricksClusterResize)
 
 ## Jobs
-- [Add-DatabricksNotebookJob](Add-DatabricksNotebookJob.md)
-- [Get-DatabricksJobs](Get-DatabricksJobs.md)
-- [Remove-DatabricksJob](Remove-DatabricksJob.md)
+- [Add-DatabricksNotebookJob](Add-DatabricksNotebookJob)
+- [Get-DatabricksJobs](Get-DatabricksJobs)
+- [Remove-DatabricksJob](Remove-DatabricksJob)
 
 ## Libraries
-- [Add-DatabricksLibrary](Add-DatabricksLibrary.md)
-- [Get-DatabricksLibraries](Get-DatabricksLibraries.md)
+- [Add-DatabricksLibrary](Add-DatabricksLibrary)
+- [Get-DatabricksLibraries](Get-DatabricksLibraries)
 
 ## Secrets
-- [Add-DatabricksSecretScope](Add-DatabricksSecretScope.md)
-- [Set-DatabricksSecret](Set-DatabricksSecret.md)
+- [Add-DatabricksSecretScope](Add-DatabricksSecretScope)
+- [Set-DatabricksSecret](Set-DatabricksSecret)
 
