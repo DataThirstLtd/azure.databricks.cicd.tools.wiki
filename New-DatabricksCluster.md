@@ -15,8 +15,8 @@ Creates a new Databricks cluster
 ```
 New-DatabricksCluster [-BearerToken] <String> [-Region] <String> [-ClusterName] <String>
  [-SparkVersion] <String> [-NodeType] <String> [[-DriverNodeType] <String>] [-MinNumberOfWorkers] <Int32>
- [-MaxNumberOfWorkers] <Int32> [[-AutoTerminationMinutes] <Int32>] [[-Spark_conf] <String>]
- [[-CustomTags] <String[]>] [[-InitScripts] <String[]>] [[-SparkEnvVars] <String[]>] [-UniqueNames] [-Update]
+ [-MaxNumberOfWorkers] <Int32> [[-AutoTerminationMinutes] <Int32>] [[-Spark_conf] <Hashtable>]
+ [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>] [-UniqueNames] [-Update]
  [[-PythonVersion] <String>] [<CommonParameters>]
 ```
 
@@ -182,10 +182,11 @@ Accept wildcard characters: False
 ```
 
 ### -Spark_conf
-{{Fill Spark_conf Description}}
+Hashtable. 
+Example @{"spark.speculation"=$true; "spark.streaming.ui.retainedBatches"= 5}
 
 ```yaml
-Type: String
+Type: Hashtable
 Parameter Sets: (All)
 Aliases:
 
@@ -197,11 +198,11 @@ Accept wildcard characters: False
 ```
 
 ### -CustomTags
-Custom Tags to set, provide key value pair array as Json string.
-Example: '{"key": "CreatedBy", "value": "simon"}', '{"key":"Date","value":"1st Jan 2000"}'
+Custom Tags to set, provide hash table of tags.
+Example: @{CreatedBy="SimonDM";NumOfNodes=2;CanDelete=$true}
 
 ```yaml
-Type: String[]
+Type: Hashtable
 Parameter Sets: (All)
 Aliases:
 
@@ -214,7 +215,8 @@ Accept wildcard characters: False
 
 ### -InitScripts
 Init scripts to run post creation.
-Example: '{"key": "Script1", "value": "dbfs:/script/script1"}', '{"key":"Script2","value":"dbfs:/script/script2"}'
+As array of strings - paths must be full dbfs paths.
+Example: "dbfs:/script/script1", "dbfs:/script/script2"
 
 ```yaml
 Type: String[]
@@ -229,12 +231,12 @@ Accept wildcard characters: False
 ```
 
 ### -SparkEnvVars
-An object containing a set of optional, user-specified environment variable key-value pairs.
+A hashtable containing a set of optional, user-specified environment variable key-value pairs.
 Key-value pairs of the form (X,Y) are exported as is (i.e., export X='Y') while launching the driver and workers.
-Example: '{"key": "SPARK_WORKER_MEMORY", "value": "28000m"}', '{"key":"SPARK_LOCAL_DIRS","value":"/local_disk0"}'
+Example: @{SPARK_WORKER_MEMORY="29000m";SPARK_LOCAL_DIRS="/local_disk0"}
 
 ```yaml
-Type: String[]
+Type: Hashtable
 Parameter Sets: (All)
 Aliases:
 

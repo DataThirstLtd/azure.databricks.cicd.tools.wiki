@@ -18,7 +18,9 @@ Add-DatabricksNotebookJob [-BearerToken] <String> [-Region] <String> [-JobName] 
  [[-ClusterId] <String>] [[-SparkVersion] <String>] [[-NodeType] <String>] [[-DriverNodeType] <String>]
  [[-MinNumberOfWorkers] <Int32>] [[-MaxNumberOfWorkers] <Int32>] [[-Timeout] <Int32>] [[-MaxRetries] <Int32>]
  [[-ScheduleCronExpression] <String>] [[-Timezone] <String>] [-NotebookPath] <String>
- [[-NotebookParametersJson] <String>] [[-Libraries] <String[]>] [<CommonParameters>]
+ [[-NotebookParametersJson] <String>] [[-Libraries] <String[]>] [[-PythonVersion] <String>]
+ [[-Spark_conf] <Hashtable>] [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>]
+ [[-SparkEnvVars] <Hashtable>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -297,6 +299,86 @@ Aliases:
 
 Required: False
 Position: 16
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PythonVersion
+2 or 3 - defaults to 2.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 17
+Default value: 2
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Spark_conf
+Hashtable. 
+Example @{"spark.speculation"=$true; "spark.streaming.ui.retainedBatches"= 5}
+
+```yaml
+Type: Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 18
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -CustomTags
+Custom Tags to set, provide hash table of tags.
+Example: @{CreatedBy="SimonDM";NumOfNodes=2;CanDelete=$true}
+
+```yaml
+Type: Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 19
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -InitScripts
+Init scripts to run post creation.
+Example: "dbfs:/script/script1", "dbfs:/script/script2"
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 20
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SparkEnvVars
+An object containing a set of optional, user-specified environment variable key-value pairs.
+Key-value pairs of the form (X,Y) are exported as is (i.e., export X='Y') while launching the driver and workers.
+Example: '@{SPARK_WORKER_MEMORY="29000m";SPARK_LOCAL_DIRS="/local_disk0"}
+
+```yaml
+Type: Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 21
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

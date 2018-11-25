@@ -21,6 +21,9 @@
 - [Update-DatabricksClusterResize](Update-DatabricksClusterResize)
 
 ## Jobs
+- [Add-DatabricksJarJob](Add-DatabricksJarJob)
+- [Add-DatabricksSparkSubmitJob](Add-DatabricksSparkSubmitJob)
+- [Add-DatabricksPythonJob](Add-DatabricksPythonJob)
 - [Add-DatabricksNotebookJob](Add-DatabricksNotebookJob)
 - [Get-DatabricksJobs](Get-DatabricksJobs)
 - [Remove-DatabricksJob](Remove-DatabricksJob)
