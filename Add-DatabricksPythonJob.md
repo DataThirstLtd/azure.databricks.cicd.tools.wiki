@@ -20,7 +20,7 @@ Add-DatabricksPythonJob [-BearerToken] <String> [-Region] <String> [-JobName] <S
  [[-ScheduleCronExpression] <String>] [[-Timezone] <String>] [-PythonPath] <String>
  [[-PythonParameters] <String[]>] [[-Libraries] <String[]>] [[-PythonVersion] <String>]
  [[-Spark_conf] <Hashtable>] [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>]
- [[-SparkEnvVars] <Hashtable>] [<CommonParameters>]
+ [[-SparkEnvVars] <Hashtable>] [-RunImmediate] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -382,6 +382,24 @@ Aliases:
 Required: False
 Position: 21
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -RunImmediate
+Switch.
+Performs a Run Now task instead of creating a job.
+The process is executed immediately in an async process.
+Setting this option returns a RunId.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

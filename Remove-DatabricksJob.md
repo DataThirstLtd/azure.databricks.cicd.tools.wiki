@@ -13,7 +13,7 @@ Delete a job from Databricks with given Job Id
 ## SYNTAX
 
 ```
-Remove-DatabricksJob [-BearerToken] <String> [-Region] <String> [[-JobId] <String>] [<CommonParameters>]
+Remove-DatabricksJob [-BearerToken] <String> [-Region] <String> [-JobId] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -66,7 +66,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
+Required: True
 Position: 3
 Default value: None
 Accept pipeline input: False

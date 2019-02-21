@@ -13,7 +13,8 @@ schema: 2.0.0
 ## SYNTAX
 
 ```
-Add-DatabricksSecretScope [-BearerToken] <String> [-Region] <String> [-ScopeName] <String> [<CommonParameters>]
+Add-DatabricksSecretScope [-BearerToken] <String> [-Region] <String> [-ScopeName] <String>
+ [[-KeyVaultResourceId] <String>] [-AllUserAccess] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,6 +31,21 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
+### -AllUserAccess
+{{Fill AllUserAccess Description}}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -BearerToken
 {{Fill BearerToken Description}}
 
@@ -40,6 +56,21 @@ Aliases:
 
 Required: True
 Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -KeyVaultResourceId
+{{Fill KeyVaultResourceId Description}}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

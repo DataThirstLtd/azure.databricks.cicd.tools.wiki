@@ -78,7 +78,7 @@ Accept wildcard characters: False
 ```
 
 ### -LibraryType
-egg, jar, pypi etc
+egg, jar, pypi, whl, cran, maven
 
 ```yaml
 Type: String
