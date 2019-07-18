@@ -20,7 +20,8 @@ Add-DatabricksNotebookJob [-BearerToken] <String> [-Region] <String> [-JobName] 
  [[-ScheduleCronExpression] <String>] [[-Timezone] <String>] [-NotebookPath] <String>
  [[-NotebookParametersJson] <String>] [[-Libraries] <String[]>] [[-PythonVersion] <String>]
  [[-Spark_conf] <Hashtable>] [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>]
- [[-SparkEnvVars] <Hashtable>] [<CommonParameters>]
+ [[-SparkEnvVars] <Hashtable>] [-RunImmediate] [[-ClusterLogPath] <String>] [[-InstancePoolId] <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -104,7 +105,7 @@ Accept wildcard characters: False
 
 ### -SparkVersion
 Spark version for cluster that will run the job.
-Example: 4.0.x-scala2.11
+Example: 5.3.x-scala2.11
 Note: Ignored if ClusterId is populated.
 
 ```yaml
@@ -273,7 +274,7 @@ Accept wildcard characters: False
 ```
 
 ### -NotebookParametersJson
-{{Fill NotebookParametersJson Description}}
+{{ Fill NotebookParametersJson Description }}
 
 ```yaml
 Type: String
@@ -314,7 +315,7 @@ Aliases:
 
 Required: False
 Position: 17
-Default value: 2
+Default value: 3
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -384,9 +385,57 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -RunImmediate
+Switch.
+Performs a Run Now task instead of creating a job.
+The process is executed immediately in an async process.
+Setting this option returns a RunId.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ClusterLogPath
+DBFS Location for Cluster logs - must start with dbfs:/
+Example dbfs:/logs/mycluster
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 22
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -InstancePoolId
+{{ Fill InstancePoolId Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 23
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 

@@ -19,7 +19,8 @@ Add-DatabricksJarJob [-BearerToken] <String> [-Region] <String> [-JobName] <Stri
  [[-MaxNumberOfWorkers] <Int32>] [[-Timeout] <Int32>] [[-MaxRetries] <Int32>]
  [[-ScheduleCronExpression] <String>] [[-Timezone] <String>] [-JarPath] <String> [-JarMainClass] <String>
  [[-JarParameters] <String[]>] [[-Libraries] <String[]>] [[-Spark_conf] <Hashtable>]
- [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>] [<CommonParameters>]
+ [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>]
+ [[-ClusterLogPath] <String>] [[-InstancePoolId] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -103,7 +104,7 @@ Accept wildcard characters: False
 
 ### -SparkVersion
 Spark version for cluster that will run the job.
-Example: 4.0.x-scala2.11
+Example: 5.3.x-scala2.11
 Note: Ignored if ClusterId is populated.
 
 ```yaml
@@ -386,9 +387,39 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -ClusterLogPath
+DBFS Location for Cluster logs - must start with dbfs:/
+Example dbfs:/logs/mycluster
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 22
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -InstancePoolId
+{{ Fill InstancePoolId Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 23
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 

@@ -14,7 +14,7 @@ Pulls the contents of a Databricks folder (and subfolders) locally so that they 
 
 ```
 Export-DatabricksFolder [-BearerToken] <String> [-Region] <String> [-ExportPath] <String>
- [[-LocalOutputPath] <String>] [<CommonParameters>]
+ [[-LocalOutputPath] <String>] [[-Format] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -89,9 +89,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Format
+Defaults to SOURCE.
+Options DBC, HTML, JUPYTER
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
+Default value: SOURCE
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 

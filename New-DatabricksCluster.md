@@ -17,7 +17,7 @@ New-DatabricksCluster [-BearerToken] <String> [-Region] <String> [-ClusterName] 
  [-SparkVersion] <String> [-NodeType] <String> [[-DriverNodeType] <String>] [-MinNumberOfWorkers] <Int32>
  [-MaxNumberOfWorkers] <Int32> [[-AutoTerminationMinutes] <Int32>] [[-Spark_conf] <Hashtable>]
  [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>] [-UniqueNames] [-Update]
- [[-PythonVersion] <String>] [<CommonParameters>]
+ [[-PythonVersion] <String>] [[-ClusterLogPath] <String>] [[-InstancePoolId] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -65,7 +65,7 @@ Accept wildcard characters: False
 ```
 
 ### -ClusterName
-{{Fill ClusterName Description}}
+{{ Fill ClusterName Description }}
 
 ```yaml
 Type: String
@@ -81,7 +81,7 @@ Accept wildcard characters: False
 
 ### -SparkVersion
 Spark version for cluster.
-Example: 4.0.x-scala2.11
+Example: 5.3.x-scala2.11
 See Get-DatabricksSparkVersions
 
 ```yaml
@@ -284,7 +284,7 @@ Accept wildcard characters: False
 ```
 
 ### -PythonVersion
-2 or 3 - defaults to 2.
+2 or 3 - defaults to 3.
 
 ```yaml
 Type: String
@@ -293,14 +293,45 @@ Aliases:
 
 Required: False
 Position: 14
-Default value: 2
+Default value: 3
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ClusterLogPath
+DBFS Location for Cluster logs - must start with dbfs:/
+Example dbfs:/logs/mycluster
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 15
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -InstancePoolId
+If you would liek to use nodes from an instance pool set the pool id 
+https://docs.azuredatabricks.net/user-guide/instance-pools/index.html#instance-pools
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 16
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 

@@ -17,9 +17,10 @@ Script uses Databricks API 2.0 create job query: https://docs.azuredatabricks.ne
 Add-DatabricksSparkSubmitJob [-BearerToken] <String> [-Region] <String> [-JobName] <String>
  [-SparkVersion] <String> [-NodeType] <String> [[-DriverNodeType] <String>] [-MinNumberOfWorkers] <Int32>
  [-MaxNumberOfWorkers] <Int32> [[-Timeout] <Int32>] [[-MaxRetries] <Int32>]
- [[-ScheduleCronExpression] <String>] [[-Timezone] <String>] [-SparkSubmitParameters] <String[]>
+ [[-ScheduleCronExpression] <String>] [[-Timezone] <String>] [[-SparkSubmitParameters] <String[]>]
  [[-PythonVersion] <String>] [[-Spark_conf] <Hashtable>] [[-CustomTags] <Hashtable>]
- [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>] [<CommonParameters>]
+ [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>] [[-ClusterLogPath] <String>]
+ [[-InstancePoolId] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -90,7 +91,7 @@ Accept wildcard characters: False
 
 ### -SparkVersion
 Spark version for cluster that will run the job.
-Example: 4.0.x-scala2.11
+Example: 5.3.x-scala2.11
 
 ```yaml
 Type: String
@@ -246,7 +247,7 @@ Type: String[]
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 13
 Default value: None
 Accept pipeline input: False
@@ -263,7 +264,7 @@ Aliases:
 
 Required: False
 Position: 14
-Default value: 2
+Default value: 3
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -333,9 +334,38 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -ClusterLogPath
+{{ Fill ClusterLogPath Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 19
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -InstancePoolId
+{{ Fill InstancePoolId Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 20
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 

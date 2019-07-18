@@ -95,6 +95,34 @@ Accept wildcard characters: False
 ### -LibrarySettings
 Settings can by path to jar (starting dbfs), pypi name (optionally with repo), or egg
 
+If jar, URI of the jar to be installed.
+DBFS and S3 URIs are supported.
+For example: { "jar": "dbfs:/mnt/databricks/library.jar" } or { "jar": "s3://my-bucket/library.jar" }.
+If S3 is used, make sure the cluster has read access on the library.
+You may need to launch the cluster with an IAM role to access the S3 URI.
+
+If egg, URI of the egg to be installed.
+DBFS and S3 URIs are supported.
+For example: { "egg": "dbfs:/my/egg" } or { "egg": "s3://my-bucket/egg" }.
+If S3 is used, make sure the cluster has read access on the library.
+You may need to launch the cluster with an IAM role to access the S3 URI.
+
+If whl, URI of the wheel or zipped wheels to be installed.
+DBFS and S3 URIs are supported.
+For example: { "whl": "dbfs:/my/whl" } or { "whl": "s3://my-bucket/whl" }.
+If S3 is used, make sure the cluster has read access on the library.
+You may need to launch the cluster with an IAM role to access the S3 URI.
+Also the wheel file name needs to use the correct convention.
+If zipped wheels are to be installed, the file name suffix should be .wheelhouse.zip.
+
+If pypi, specification of a PyPI library to be installed.
+For example: { "package": "simplejson" }
+
+If maven, specification of a Maven library to be installed.
+For example: { "coordinates": "org.jsoup:jsoup:1.7.2" }
+
+If cran, specification of a CRAN library to be installed.
+
 ```yaml
 Type: String
 Parameter Sets: (All)
@@ -126,8 +154,7 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
