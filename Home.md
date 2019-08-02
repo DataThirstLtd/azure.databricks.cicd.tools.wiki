@@ -2,6 +2,7 @@
 
 ## DBFS
 - [Add-DatabricksDBFSFile](Add-DatabricksDBFSFile)
+- [Add-DatabricksDBFSFolder](Add-DatabricksDBFSFolder)
 - [Get-DatabricksDBFSFolder](Get-DatabricksDBFSFolder)
 - [Remove-DatabricksDBFSItem](Remove-DatabricksDBFSItem)
 
@@ -18,7 +19,10 @@
 - [Remove-DatabricksCluster](Remove-DatabricksCluster)
 - [Start-DatabricksCluster](Start-DatabricksCluster)
 - [Stop-DatabricksCluster](Stop-DatabricksCluster)
+- [Restart-DatabricksCluster](Restart-DatabricksCluster)
 - [Update-DatabricksClusterResize](Update-DatabricksClusterResize)
+- [Get-DatabricksSparkVersions](Get-DatabricksSparkVersions)
+- [Get-DatabricksNodeTypes](Get-DatabricksNodeTypes)
 
 ## Jobs
 - [Add-DatabricksJarJob](Add-DatabricksJarJob)
@@ -26,13 +30,24 @@
 - [Add-DatabricksPythonJob](Add-DatabricksPythonJob)
 - [Add-DatabricksNotebookJob](Add-DatabricksNotebookJob)
 - [Get-DatabricksJobs](Get-DatabricksJobs)
+- [Get-DatabricksJobId](Get-DatabricksJobId)
 - [Remove-DatabricksJob](Remove-DatabricksJob)
+- [Get-DatabricksRun](Get-DatabricksRun)
+- [Get-DatabricksJobRun](Get-DatabricksJobRun)
 
 ## Libraries
 - [Add-DatabricksLibrary](Add-DatabricksLibrary)
 - [Get-DatabricksLibraries](Get-DatabricksLibraries)
+- [Remove-DatabricksLibraries](Remove-DatabricksLibraries)
 
 ## Secrets
 - [Add-DatabricksSecretScope](Add-DatabricksSecretScope)
 - [Set-DatabricksSecret](Set-DatabricksSecret)
+- [Remove-DatabricksSecretScope](Remove-DatabricksSecretScope)
 
+## Groups
+- [Add-DatabricksGroup](Add-DatabricksGroup)
+- [Add-DatabricksMemberToGroup](Add-DatabricksMemberToGroup)
+- [Get-DatabricksGroupMembers](Get-DatabricksGroupMembers)
+- [Get-DatabricksGroups](Get-DatabricksGroups)
+- [Remove-DatabricksGroup](Remove-DatabricksGroup)
