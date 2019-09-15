@@ -12,8 +12,14 @@ Pulls the contents of a Databricks folder (and subfolders) locally so that they 
 
 ## SYNTAX
 
+### Bearer
 ```
-Get-DatabricksClusters [-BearerToken] <String> [-Region] <String> [[-ClusterId] <String>] [<CommonParameters>]
+Get-DatabricksClusters -BearerToken <String> [-Region <String>] [-ClusterId <String>] [<CommonParameters>]
+```
+
+### AAD
+```
+Get-DatabricksClusters [-Region <String>] [-ClusterId <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -35,11 +41,11 @@ Your Databricks Bearer token to authenticate to your workspace (see User Setting
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Bearer
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -53,8 +59,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
-Position: 2
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -70,9 +76,9 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 

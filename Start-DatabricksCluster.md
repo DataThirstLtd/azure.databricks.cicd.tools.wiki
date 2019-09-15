@@ -13,7 +13,7 @@ Starts a Databricks cluster or set of clusters with the same name.
 ## SYNTAX
 
 ```
-Start-DatabricksCluster [-BearerToken] <String> [-Region] <String> [[-ClusterName] <String>]
+Start-DatabricksCluster [[-BearerToken] <String>] [[-Region] <String>] [[-ClusterName] <String>]
  [[-ClusterId] <String>] [<CommonParameters>]
 ```
 
@@ -39,7 +39,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -54,7 +54,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

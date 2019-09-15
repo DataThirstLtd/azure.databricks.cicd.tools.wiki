@@ -13,7 +13,7 @@ List all Secret Scopes
 ## SYNTAX
 
 ```
-Get-DatabricksSecretScopes [-BearerToken] <String> [-Region] <String> [[-ScopeName] <String>]
+Get-DatabricksSecretScopes [[-BearerToken] <String>] [[-Region] <String>] [[-ScopeName] <String>]
  [<CommonParameters>]
 ```
 
@@ -38,7 +38,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -53,7 +53,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

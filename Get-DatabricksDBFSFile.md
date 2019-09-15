@@ -13,8 +13,8 @@ Get a listing of files and folders within DBFS
 ## SYNTAX
 
 ```
-Get-DatabricksDBFSFile [-BearerToken] <String> [-Region] <String> [-DBFSFile] <String> [-TargetFile] <String>
- [<CommonParameters>]
+Get-DatabricksDBFSFile [[-BearerToken] <String>] [[-Region] <String>] [-DBFSFile] <String>
+ [-TargetFile] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -37,7 +37,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -52,7 +52,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

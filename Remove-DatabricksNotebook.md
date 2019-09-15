@@ -13,7 +13,7 @@ Removes a Databricks notebook or folder from the workspace
 ## SYNTAX
 
 ```
-Remove-DatabricksNotebook [-BearerToken] <String> [-Region] <String> [-Path] <String> [-Recursive]
+Remove-DatabricksNotebook [[-BearerToken] <String>] [[-Region] <String>] [-Path] <String> [-Recursive]
  [<CommonParameters>]
 ```
 
@@ -37,7 +37,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -52,7 +52,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

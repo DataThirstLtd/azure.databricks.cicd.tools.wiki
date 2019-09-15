@@ -14,7 +14,7 @@ Script uses Databricks API 2.0 create job query: https://docs.azuredatabricks.ne
 ## SYNTAX
 
 ```
-Add-DatabricksJarJob [-BearerToken] <String> [-Region] <String> [-JobName] <String> [[-ClusterId] <String>]
+Add-DatabricksJarJob [[-BearerToken] <String>] [[-Region] <String>] [-JobName] <String> [[-ClusterId] <String>]
  [[-SparkVersion] <String>] [[-NodeType] <String>] [[-DriverNodeType] <String>] [[-MinNumberOfWorkers] <Int32>]
  [[-MaxNumberOfWorkers] <Int32>] [[-Timeout] <Int32>] [[-MaxRetries] <Int32>]
  [[-ScheduleCronExpression] <String>] [[-Timezone] <String>] [-JarPath] <String> [-JarMainClass] <String>
@@ -47,7 +47,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -62,7 +62,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

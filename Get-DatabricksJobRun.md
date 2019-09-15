@@ -13,7 +13,7 @@ Displays the job output for a specific run
 ## SYNTAX
 
 ```
-Get-DatabricksJobRun [-BearerToken] <String> [-Region] <String> [-RunId] <String> [<CommonParameters>]
+Get-DatabricksJobRun [[-BearerToken] <String>] [[-Region] <String>] [-RunId] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,7 +38,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -53,7 +53,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

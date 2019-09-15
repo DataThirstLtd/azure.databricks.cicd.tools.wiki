@@ -1,5 +1,8 @@
 # User Documentation for azure.databricks.cicd.tools Module
 
+## Getting Started
+- [Connect-Databricks](Connect-Databricks)
+
 ## DBFS
 - [Add-DatabricksDBFSFile](Add-DatabricksDBFSFile)
 - [Add-DatabricksDBFSFolder](Add-DatabricksDBFSFolder)
@@ -34,6 +37,7 @@
 - [Remove-DatabricksJob](Remove-DatabricksJob)
 - [Get-DatabricksRun](Get-DatabricksRun)
 - [Get-DatabricksJobRun](Get-DatabricksJobRun)
+- [Get-DatabricksJobRunList](Get-DatabricksJobRunList)
 
 ## Libraries
 - [Add-DatabricksLibrary](Add-DatabricksLibrary)
@@ -51,3 +55,10 @@
 - [Get-DatabricksGroupMembers](Get-DatabricksGroupMembers)
 - [Get-DatabricksGroups](Get-DatabricksGroups)
 - [Remove-DatabricksGroup](Remove-DatabricksGroup)
+
+## Users & Permissions
+- [Get-DatabricksPermissionLevels](Get-DatabricksPermissionLevels)
+- [Set-DatabricksPermission](Set-DatabricksPermission)
+- [Get-DatabricksServicePrincipals](Get-DatabricksServicePrincipals)
+- [Get-DatabricksPermissionLevels](Get-DatabricksPermissionLevels)
+- [Add-DatabricksUser](Add-DatabricksUser)

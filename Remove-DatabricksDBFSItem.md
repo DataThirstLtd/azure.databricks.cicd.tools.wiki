@@ -13,7 +13,8 @@ Delete a file or folder within DBFS
 ## SYNTAX
 
 ```
-Remove-DatabricksDBFSItem [-BearerToken] <String> [-Region] <String> [[-Path] <String>] [<CommonParameters>]
+Remove-DatabricksDBFSItem [[-BearerToken] <String>] [[-Region] <String>] [[-Path] <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,7 +39,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -53,7 +54,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

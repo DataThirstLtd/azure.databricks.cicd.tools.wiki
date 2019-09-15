@@ -13,7 +13,8 @@ Get a list of Libraries and thier statuses for a Databricks cluster
 ## SYNTAX
 
 ```
-Get-DatabricksLibraries [-BearerToken] <String> [-Region] <String> [-ClusterId] <String> [<CommonParameters>]
+Get-DatabricksLibraries [[-BearerToken] <String>] [[-Region] <String>] [-ClusterId] <String>
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,7 +37,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -51,7 +52,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

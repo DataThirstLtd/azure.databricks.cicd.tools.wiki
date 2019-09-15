@@ -13,7 +13,8 @@ Delete a group from Databricks with given group name
 ## SYNTAX
 
 ```
-Remove-DatabricksGroup [-BearerToken] <String> [-Region] <String> [-GroupName] <String> [<CommonParameters>]
+Remove-DatabricksGroup [[-BearerToken] <String>] [[-Region] <String>] [-GroupName] <String>
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,7 +37,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -51,7 +52,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

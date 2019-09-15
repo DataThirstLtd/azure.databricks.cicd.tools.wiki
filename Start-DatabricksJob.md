@@ -13,7 +13,7 @@ Starts a Databricks Job by id or name.
 ## SYNTAX
 
 ```
-Start-DatabricksJob [-BearerToken] <String> [-Region] <String> [[-JobName] <String>] [[-JobId] <String>]
+Start-DatabricksJob [[-BearerToken] <String>] [[-Region] <String>] [[-JobName] <String>] [[-JobId] <String>]
  [[-PythonParameters] <String[]>] [[-JarParameters] <String[]>] [[-SparkSubmitParameters] <String[]>]
  [[-NotebookParametersJson] <String>] [<CommonParameters>]
 ```
@@ -40,7 +40,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -55,7 +55,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

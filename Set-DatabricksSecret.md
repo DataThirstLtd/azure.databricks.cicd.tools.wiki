@@ -13,8 +13,8 @@ Create a scope to store Databricks secret in.
 ## SYNTAX
 
 ```
-Set-DatabricksSecret [-BearerToken] <String> [-Region] <String> [-ScopeName] <String> [-SecretName] <String>
- [-SecretValue] <String> [<CommonParameters>]
+Set-DatabricksSecret [[-BearerToken] <String>] [[-Region] <String>] [-ScopeName] <String>
+ [-SecretName] <String> [-SecretValue] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -40,7 +40,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -55,7 +55,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

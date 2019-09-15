@@ -13,7 +13,7 @@ Creates a new Databricks cluster
 ## SYNTAX
 
 ```
-New-DatabricksCluster [-BearerToken] <String> [-Region] <String> [-ClusterName] <String>
+New-DatabricksCluster [[-BearerToken] <String>] [[-Region] <String>] [-ClusterName] <String>
  [-SparkVersion] <String> [-NodeType] <String> [[-DriverNodeType] <String>] [-MinNumberOfWorkers] <Int32>
  [-MaxNumberOfWorkers] <Int32> [[-AutoTerminationMinutes] <Int32>] [[-Spark_conf] <Hashtable>]
  [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>] [-UniqueNames] [-Update]
@@ -42,7 +42,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -57,7 +57,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False

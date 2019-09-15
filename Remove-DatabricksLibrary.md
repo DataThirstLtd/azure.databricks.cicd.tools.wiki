@@ -13,7 +13,7 @@ Remove a library from a cluster - note the cluster must be restarted to complete
 ## SYNTAX
 
 ```
-Remove-DatabricksLibrary [-BearerToken] <String> [-Region] <String> [-ClusterId] <String>
+Remove-DatabricksLibrary [[-BearerToken] <String>] [[-Region] <String>] [-ClusterId] <String>
  [-LibraryType] <String> [-LibrarySettings] <String> [<CommonParameters>]
 ```
 
@@ -37,7 +37,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -52,7 +52,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False
