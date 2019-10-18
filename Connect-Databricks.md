@@ -19,13 +19,13 @@ Connect-Databricks -BearerToken <String> -Region <String> [<CommonParameters>]
 
 ### AADwithResource
 ```
-Connect-Databricks -Region <String> -ClientId <String> -Secret <String> -TenantId <String>
+Connect-Databricks -Region <String> -ApplicationId <String> -Secret <String> -TenantId <String>
  -SubscriptionId <String> -ResourceGroupName <String> -WorkspaceName <String> [-Force] [<CommonParameters>]
 ```
 
 ### AADwithOrgId
 ```
-Connect-Databricks -Region <String> -ClientId <String> -Secret <String> -DatabricksOrgId <String>
+Connect-Databricks -Region <String> -ApplicationId <String> -Secret <String> -DatabricksOrgId <String>
  -TenantId <String> [-Force] [<CommonParameters>]
 ```
 
@@ -37,14 +37,14 @@ Supports Service Princial AAD authenication or via Databricks Bearer Token
 
 ### EXAMPLE 1
 ```
-Connect-Databricks -Region "westeurope" -ClientId "8a686772-0e5b-4cdb-ad19-bf1d1e7f89f3" -Secret "myPrivateSecret" -DatabricksOrgId 1234567 -TenantId "8a686772-0e5b-4cdb-ad19-bf1d1e7f89f3"
+Connect-Databricks -Region "westeurope" -ApplicationId "8a686772-0e5b-4cdb-ad19-bf1d1e7f89f3" -Secret "myPrivateSecret" -DatabricksOrgId 1234567 -TenantId "8a686772-0e5b-4cdb-ad19-bf1d1e7f89f3"
 ```
 
 This example of a DIRECT connection (using the Databricks organisation Id)
 
 ### EXAMPLE 2
 ```
-Connect-Databricks -Region "westeurope" -ClientId "8a686772-0e5b-4cdb-ad19-bf1d1e7f89f3" -Secret "myPrivateSecret" -ResourceGroupName "MyResourceGroup" -SubscriptionId "9a686882-0e5b-4edb-cd49-cf1f1e7f34d9" -WorkspaceName "workspaceName" -TenantId "8a686772-0e5b-4cdb-ad19-bf1d1e7f89f3"
+Connect-Databricks -Region "westeurope" -ApplicationId "8a686772-0e5b-4cdb-ad19-bf1d1e7f89f3" -Secret "myPrivateSecret" -ResourceGroupName "MyResourceGroup" -SubscriptionId "9a686882-0e5b-4edb-cd49-cf1f1e7f34d9" -WorkspaceName "workspaceName" -TenantId "8a686772-0e5b-4cdb-ad19-bf1d1e7f89f3"
 ```
 
 This example of a MANAGMENT connection (using the Azure resource identifiers to connect)
@@ -88,7 +88,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ClientId
+### -ApplicationId
 Azure Active Directory Service Principal Client ID (as known as Application ID)
 
 ```yaml
@@ -135,7 +135,7 @@ Accept wildcard characters: False
 ```
 
 ### -TenantId
-Tenant Id (Directory ID) for the AAD owning the ClientId
+Tenant Id (Directory ID) for the AAD owning the ApplicationId
 
 ```yaml
 Type: String

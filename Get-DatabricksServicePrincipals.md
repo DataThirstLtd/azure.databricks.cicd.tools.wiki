@@ -84,7 +84,7 @@ Accept wildcard characters: False
 
 ### -ServicePrincipalId
 Optional.
-Returns just a single service principal using the ServicePrincipalId/ClientId/ApplicationId.
+Returns just a single service principal using the ServicePrincipalId/ApplicationId/ClientId.
 
 ```yaml
 Type: String
