@@ -60,5 +60,7 @@
 - [Get-DatabricksPermissionLevels](Get-DatabricksPermissionLevels)
 - [Set-DatabricksPermission](Set-DatabricksPermission)
 - [Get-DatabricksServicePrincipals](Get-DatabricksServicePrincipals)
-- [Get-DatabricksPermissionLevels](Get-DatabricksPermissionLevels)
 - [Add-DatabricksUser](Add-DatabricksUser)
+
+## Generic
+- [Invoke-DatabricksAPI](Invoke-DatabricksAPI)
