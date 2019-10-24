@@ -8,7 +8,7 @@ schema: 2.0.0
 # Get-DatabricksClusters
 
 ## SYNOPSIS
-Pulls the contents of a Databricks folder (and subfolders) locally so that they can be committed to a repo
+Get a list of Datbricks Clusters
 
 ## SYNTAX
 
@@ -23,7 +23,7 @@ Get-DatabricksClusters [-Region <String>] [-ClusterId <String>] [<CommonParamete
 ```
 
 ## DESCRIPTION
-Pulls the contents of a Databricks folder (and subfolders) locally so that they can be committed to a repo
+Get a list of Datbricks Clusters
 
 ## EXAMPLES
 

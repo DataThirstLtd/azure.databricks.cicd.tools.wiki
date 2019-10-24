@@ -63,7 +63,7 @@ Accept wildcard characters: False
 ```
 
 ### -Principal
-"user_name"â€‹â€‹ || â€‹"group_name"â€‹ â€‹|| "service_principal_name"
+"user_name"​​ || ​"group_name"​ ​|| "service_principal_name"
 
 ```yaml
 Type: String
@@ -79,6 +79,7 @@ Accept wildcard characters: False
 
 ### -PermissionLevel
 See Get-DatabricksPermissionLevels
+For Secret Scopes this value must be READ, WRITE or MANAGE
 
 ```yaml
 Type: String
@@ -93,7 +94,7 @@ Accept wildcard characters: False
 ```
 
 ### -DatabricksObjectType
-Job, Cluster or Instance-pool
+Job, Cluster, secretScope or Instance-pool
 
 ```yaml
 Type: String
@@ -108,7 +109,7 @@ Accept wildcard characters: False
 ```
 
 ### -DatabricksObjectId
-JobUd, ClusterId or Instance-poolId
+JobId, ClusterId, secretScope or Instance-poolId
 
 ```yaml
 Type: String

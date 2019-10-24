@@ -14,7 +14,7 @@ Pushes the contents of a local folder (and subfolders) to Databricks
 
 ```
 Import-DatabricksFolder [[-BearerToken] <String>] [[-Region] <String>] [-LocalPath] <String>
- [-DatabricksPath] <String> [<CommonParameters>]
+ [-DatabricksPath] <String> [-Clean] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -85,6 +85,22 @@ Aliases:
 Required: True
 Position: 4
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Clean
+Optional Switch.
+Delete the Databricks Workspace folder before copying files
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

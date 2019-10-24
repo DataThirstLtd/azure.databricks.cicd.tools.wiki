@@ -8,7 +8,7 @@ schema: 2.0.0
 # Add-DatabricksSecretScope
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Create a scope to store Databricks secret in.
 
 ## SYNTAX
 
@@ -18,66 +18,23 @@ Add-DatabricksSecretScope [[-BearerToken] <String>] [[-Region] <String>] [-Scope
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Create a scope to store Databricks secret in.
+Note the the Set-DatabricksSecret command creates the scope if it does not exist.
+Populate KeyVaultResourceId to create a scope from a Key Vault
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Add-DatabricksSecretScope -BearerToken $BearerToken -Region $Region -ScopeName "Test1"
 ```
 
-{{ Add example description here }}
+This example creates a scope called Test1
 
 ## PARAMETERS
 
-### -AllUserAccess
-{{ Fill AllUserAccess Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -BearerToken
-{{ Fill BearerToken Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 0
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -KeyVaultResourceId
-{{ Fill KeyVaultResourceId Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 3
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Region
-{{ Fill Region Description }}
+Your Databricks Bearer token to authenticate to your workspace (see User Settings in Databricks WebUI)
 
 ```yaml
 Type: String
@@ -91,8 +48,23 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Region
+Azure Region - must match the URL of your Databricks workspace, example northeurope
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -ScopeName
-{{ Fill ScopeName Description }}
+Name for the scope - do not include spaces or special characters.
 
 ```yaml
 Type: String
@@ -100,8 +72,44 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: 3
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -KeyVaultResourceId
+Resource ID for a Key Vault to attach this scope to an Azure Key Vault.
+Should be in the URI form, 
+see the properties blade of your Key Vault and copy the RESOURCE ID
+THIS IS IN PREVIEW AND NOT OFFICALLY SUPPORTED BY DATABRICKS YET
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -AllUserAccess
+By default only the user creating the scope has access to secrets.
+When you set this flag all users will
+have access.
+Hopefully better permissions controls will come.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -111,11 +119,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
-
 ## OUTPUTS
 
-### System.Object
 ## NOTES
+Author: Simon D'Morias / Data Thirst Ltd
 
 ## RELATED LINKS

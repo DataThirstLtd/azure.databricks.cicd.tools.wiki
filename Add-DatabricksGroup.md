@@ -8,7 +8,7 @@ schema: 2.0.0
 # Add-DatabricksGroup
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Create a user group in a Databricks instance.
 
 ## SYNTAX
 
@@ -17,51 +17,21 @@ Add-DatabricksGroup [[-BearerToken] <String>] [[-Region] <String>] [-GroupName] 
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Create a user group in a Databricks instance.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Add-DatabricksGroup -BearerToken $BearerToken -Region $Region -GroupName acme
 ```
 
-{{ Add example description here }}
+This example creates a group called acme
 
 ## PARAMETERS
 
 ### -BearerToken
-{{ Fill BearerToken Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 0
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -GroupName
-{{ Fill GroupName Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 2
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Region
-{{ Fill Region Description }}
+Your Databricks Bearer token to authenticate to your workspace (see User Settings in Databricks WebUI)
 
 ```yaml
 Type: String
@@ -75,16 +45,44 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Region
+Azure Region - must match the URL of your Databricks workspace, example northeurope
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GroupName
+Name for the new group.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
-### None
-
 ## OUTPUTS
 
-### System.Object
 ## NOTES
+Author: Tadeusz Balcer
 
 ## RELATED LINKS

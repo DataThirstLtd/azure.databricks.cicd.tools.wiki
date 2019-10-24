@@ -89,7 +89,7 @@ Accept wildcard characters: False
 ```
 
 ### -ApplicationId
-Azure Active Directory Service Principal Client ID (as known as Application ID)
+Azure Active Directory Service Principal Client ID (also known as Application ID)
 
 ```yaml
 Type: String

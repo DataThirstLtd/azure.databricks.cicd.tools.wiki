@@ -8,7 +8,7 @@ schema: 2.0.0
 # Add-DatabricksUser
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Add a user to Databricks workspace with entitlements and groups
 
 ## SYNTAX
 
@@ -18,66 +18,22 @@ Add-DatabricksUser [[-BearerToken] <String>] [[-Region] <String>] [-Username] <S
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Add a user to Databricks workspace with entitlements and groups.
+If the user exists the error will be ignored but note that the entitlments and groups requested will not be applied
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Add-DatabricksUser -BearerToken $BearerToken -Region $Region -Username BillyBob@datathirst.net
 ```
 
-{{ Add example description here }}
+This example creates a group called acme
 
 ## PARAMETERS
 
 ### -BearerToken
-{{ Fill BearerToken Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 0
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Entitlements
-{{ Fill Entitlements Description }}
-
-```yaml
-Type: String[]
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 3
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Groups
-{{ Fill Groups Description }}
-
-```yaml
-Type: String[]
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 4
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Region
-{{ Fill Region Description }}
+Your Databricks Bearer token to authenticate to your workspace (see User Settings in Databricks WebUI)
 
 ```yaml
 Type: String
@@ -91,8 +47,23 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Region
+Azure Region - must match the URL of your Databricks workspace, example northeurope
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Username
-{{ Fill Username Description }}
+Email address (matched to AAD) for the user
 
 ```yaml
 Type: String
@@ -100,7 +71,37 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Entitlements
+List of entitlements for the user (such as allow-cluster-create )
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Groups
+List of GroupId's to be added to (See Get-DatabricksGroups)
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -111,11 +112,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
-
 ## OUTPUTS
 
-### System.Object
 ## NOTES
+Author: Simon D'Morias/Data Thirst Ltd
 
 ## RELATED LINKS
