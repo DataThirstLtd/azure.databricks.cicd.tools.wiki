@@ -13,11 +13,12 @@ Creates a new Databricks cluster
 ## SYNTAX
 
 ```
-New-DatabricksCluster [[-BearerToken] <String>] [[-Region] <String>] [-ClusterName] <String>
- [-SparkVersion] <String> [-NodeType] <String> [[-DriverNodeType] <String>] [-MinNumberOfWorkers] <Int32>
- [-MaxNumberOfWorkers] <Int32> [[-AutoTerminationMinutes] <Int32>] [[-Spark_conf] <Hashtable>]
+New-DatabricksCluster [[-BearerToken] <String>] [[-Region] <String>] [[-ClusterName] <String>]
+ [[-SparkVersion] <String>] [[-NodeType] <String>] [[-DriverNodeType] <String>] [[-MinNumberOfWorkers] <Int32>]
+ [[-MaxNumberOfWorkers] <Int32>] [[-AutoTerminationMinutes] <Int32>] [[-Spark_conf] <Hashtable>]
  [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>] [-UniqueNames] [-Update]
- [[-PythonVersion] <String>] [[-ClusterLogPath] <String>] [[-InstancePoolId] <String>] [<CommonParameters>]
+ [[-PythonVersion] <String>] [[-ClusterLogPath] <String>] [[-InstancePoolId] <String>]
+ [[-InputObject] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -72,7 +73,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 3
 Default value: None
 Accept pipeline input: False
@@ -89,7 +90,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 4
 Default value: None
 Accept pipeline input: False
@@ -106,7 +107,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 5
 Default value: None
 Accept pipeline input: False
@@ -140,7 +141,7 @@ Type: Int32
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 7
 Default value: 0
 Accept pipeline input: False
@@ -156,7 +157,7 @@ Type: Int32
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 8
 Default value: 0
 Accept pipeline input: False
@@ -327,6 +328,21 @@ Required: False
 Position: 16
 Default value: None
 Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -InputObject
+Pipe the contents of Get-DatabricksCluster or a json file
+
+```yaml
+Type: Object
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 17
+Default value: None
+Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 

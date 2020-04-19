@@ -14,8 +14,8 @@ Add permissions to objects
 
 ```
 Set-DatabricksPermission [[-BearerToken] <String>] [[-Region] <String>] [-Principal] <String>
- [-PermissionLevel] <String> [-DatabricksObjectType] <String> [-DatabricksObjectId] <String>
- [<CommonParameters>]
+ [[-PrincipalType] <String>] [-PermissionLevel] <String> [-DatabricksObjectType] <String>
+ [-DatabricksObjectId] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -77,6 +77,23 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -PrincipalType
+Which type of pricipal do you want to add to the object.
+Valid values for this parameter are: 
+"user_name"â€‹â€‹ || â€‹"group_name"â€‹ â€‹|| "service_principal_name"
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: User_name
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -PermissionLevel
 See Get-DatabricksPermissionLevels
 For Secret Scopes this value must be READ, WRITE or MANAGE
@@ -87,7 +104,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 4
+Position: 5
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -102,7 +119,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 5
+Position: 6
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -117,7 +134,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 6
+Position: 7
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -13,7 +13,8 @@ Displays the job output for a specific run
 ## SYNTAX
 
 ```
-Get-DatabricksJobRun [[-BearerToken] <String>] [[-Region] <String>] [-RunId] <String> [<CommonParameters>]
+Get-DatabricksJobRun [[-BearerToken] <String>] [[-Region] <String>] [-RunId] <String> [-includeNoteBookOutput]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -71,6 +72,21 @@ Aliases:
 Required: True
 Position: 3
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -includeNoteBookOutput
+When notebook returns value through dbutils.notebook.exit() api will retrieve this value. API limits this to first 5MB of output only
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

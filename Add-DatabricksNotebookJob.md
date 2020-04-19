@@ -16,12 +16,13 @@ Script uses Databricks API 2.0 create job query: https://docs.azuredatabricks.ne
 ```
 Add-DatabricksNotebookJob [[-BearerToken] <String>] [[-Region] <String>] [-JobName] <String>
  [[-ClusterId] <String>] [[-SparkVersion] <String>] [[-NodeType] <String>] [[-DriverNodeType] <String>]
- [[-MinNumberOfWorkers] <Int32>] [[-MaxNumberOfWorkers] <Int32>] [[-Timeout] <Int32>] [[-MaxRetries] <Int32>]
- [[-ScheduleCronExpression] <String>] [[-Timezone] <String>] [-NotebookPath] <String>
- [[-NotebookParametersJson] <String>] [[-Libraries] <String[]>] [[-PythonVersion] <String>]
- [[-Spark_conf] <Hashtable>] [[-CustomTags] <Hashtable>] [[-InitScripts] <String[]>]
- [[-SparkEnvVars] <Hashtable>] [-RunImmediate] [[-ClusterLogPath] <String>] [[-InstancePoolId] <String>]
- [<CommonParameters>]
+ [[-MinNumberOfWorkers] <Int32>] [[-MaxNumberOfWorkers] <Int32>] [[-Timeout] <Int32>]
+ [[-EmailAlertsOnFailure] <String>] [[-EmailAlertsOnStart] <String>] [[-EmailAlertsOnSuccess] <String>]
+ [-noAlertSkippedRuns] [[-MaxRetries] <Int32>] [[-ScheduleCronExpression] <String>] [[-Timezone] <String>]
+ [-NotebookPath] <String> [[-NotebookParametersJson] <String>] [[-Libraries] <String[]>]
+ [[-PythonVersion] <String>] [[-Spark_conf] <Hashtable>] [[-CustomTags] <Hashtable>]
+ [[-InitScripts] <String[]>] [[-SparkEnvVars] <Hashtable>] [-RunImmediate] [[-ClusterLogPath] <String>]
+ [[-InstancePoolId] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -205,6 +206,70 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -EmailAlertsOnFailure
+A string of email accounts that will receive an email if the job is failed
+Example "andrea.lewis@microsoft.com,maria.wood@microsoft.com"
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 11
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -EmailAlertsOnStart
+A string of email accounts that will receive an email if the job is started
+Example "bob.orear@microsoft.com,bob.greenberg@microsoft.com"
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 12
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -EmailAlertsOnSuccess
+A string of email accounts that will receive an email if the job is succeeded
+Example "marc.mcdonald@microsoft.com,gordon.letwin@microsoft.com"
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 13
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -noAlertSkippedRuns
+Switch.
+if set, do not send email to recipients specified in on_failure if the run is skipped.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -MaxRetries
 An optional maximum number of times to retry an unsuccessful run.
 A run is considered to be unsuccessful if it completes with a FAILED result_state or INTERNAL_ERROR life_cycle_state.
@@ -217,7 +282,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 11
+Position: 14
 Default value: 0
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -234,7 +299,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 12
+Position: 15
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -252,7 +317,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 13
+Position: 16
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -267,7 +332,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 14
+Position: 17
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -282,7 +347,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 15
+Position: 18
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -299,7 +364,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 16
+Position: 19
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -314,7 +379,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 17
+Position: 20
 Default value: 3
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -330,7 +395,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 18
+Position: 21
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -346,7 +411,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 19
+Position: 22
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -362,7 +427,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 20
+Position: 23
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -379,7 +444,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 21
+Position: 24
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -413,7 +478,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 22
+Position: 25
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -428,7 +493,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 23
+Position: 26
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -14,7 +14,7 @@ Create a scope to store Databricks secret in.
 
 ```
 Set-DatabricksSecret [[-BearerToken] <String>] [[-Region] <String>] [-ScopeName] <String>
- [-SecretName] <String> [-SecretValue] <String> [<CommonParameters>]
+ [-SecretName] <String> [-SecretValue] <String> [-AllUserAccess] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -103,6 +103,22 @@ Aliases:
 Required: True
 Position: 5
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -AllUserAccess
+By default only the user creating the scope has access to secrets. When you set this flag all users will
+have access. Hopefully better permissions controls will come.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
